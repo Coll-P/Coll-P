@@ -7,19 +7,18 @@ I am a technical professional based in Dar es Salaam, specializing in network se
 
 ## 🚀 Key Technical Projects
 
-### **Security Infrastructure & Response | Cynophel Consultants**
+### *Cynophel Consultants - [cynophel.co.tz](https://cynophel.co.tz)**
 * **Hardening & Configuration:** Managed the safe configuration of internal web servers and IT infrastructure to ensure system integrity.
 * **Incident Prevention:** Integrated and secured CCTV systems with encrypted network access for remote monitoring.
 * **Security Awareness:** Conducted staff training on cyber security basics and software security to mitigate human-factor risks.
 
-### **Application Security & QA | Eco-Digital Limited**
-* **Vulnerability Testing:** Performed rigorous application testing for both web and mobile platforms to identify security flaws.
-* **Secure Ecosystems:** Guided early adopters through secure registration and navigation within digital marketplaces.
+### **Akoliam Limited — [akoliamlimited.co.tz](https://akoliamlimited.co.tz)**
+- Built a bilingual (English/Swahili) corporate platform with Next.js and React.
+- Developed a BRELA-patented ML algorithm, smart dehydration hardware prototypes, and full-stack apps using Python, PostgreSQL, and React.js.
 
-### **AI-Enabled Sustainable Tech (Akoliam / ETE Smart Fish Hub)**
-* **Algorithm Development:** Engineered a BRELA-patented machine learning algorithm and initial hardware prototypes for smart dehydration systems.
-* **Full-Stack Development:** Built data-driven applications using Python, PostgreSQL, and React.js with a focus on secure design
-
+### **Eco - Digital Limited **
+ Conducted application vulnerability testing across web and mobile platforms.
+- Supported early adopters with secure digital marketplace registration and navigation.
 
 ---
 
