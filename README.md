@@ -17,8 +17,8 @@ I am a technical professional based in Dar es Salaam, specializing in network se
 - Developed a BRELA-patented ML algorithm, smart dehydration hardware prototypes, and full-stack apps using Python, PostgreSQL, and React.js.
 
 ### Eco - Digital Limited
-* **Conducted application vulnerability testing across web and mobile platforms
-* **Supported early adopters with secure digital marketplace registration and navigation
+* Conducted application vulnerability testing across web and mobile platforms
+* Supported early adopters with secure digital marketplace registration and navigation
 
 ---
 
