@@ -12,11 +12,11 @@ I am a technical professional based in Dar es Salaam, specializing in network se
 * **Incident Prevention:** Integrated and secured CCTV systems with encrypted network access for remote monitoring.
 * **Security Awareness:** Conducted staff training on cyber security basics and software security to mitigate human-factor risks.
 
-### **Akoliam Limited — [akoliamlimited.co.tz](https://akoliamlimited.co.tz)**
+### **_Akoliam Limited_— [akoliamlimited.co.tz](https://akoliamlimited.co.tz)**
 - Built a bilingual (English/Swahili) corporate platform with Next.js and React.
 - Developed a BRELA-patented ML algorithm, smart dehydration hardware prototypes, and full-stack apps using Python, PostgreSQL, and React.js.
 
-### **Eco - Digital Limited **
+### Eco - Digital Limited
 * **Conducted application vulnerability testing across web and mobile platforms
 * **Supported early adopters with secure digital marketplace registration and navigation
 
